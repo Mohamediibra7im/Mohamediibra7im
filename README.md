@@ -1,9 +1,10 @@
 Hi, I'm **Mohamed**.
 - I have a computer.
 - Fixing problems with architecture and logic.
-- 3rd year computer science student at [Helwan National University](http://www.hnu.edu.eg/)
+- Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/)
 - Competitive Programming Hobbyist
   - Master on Codeforces → [My Account](https://codeforces.com/profile/MIDORIYA_)
+  - ECPC'26 Finalist
   - Vice Leader and Head of Technical Committee at [HNU ICPC Community](https://github.com/HNU-ICPC-Community), training 1,000+ students.
   - Problem Setter at [Eolymp platform](https://eolymp.com)
   - Open Source Contributor at [CPH Extension](https://github.com/agrawal-d/cph)
