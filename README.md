@@ -3,7 +3,7 @@ Hi, I'm **Mohamed**.
 Full Stack Software Engineer and Codeforces Master. I build and ship production web platforms with Next.js, NestJS and PostgreSQL.
 
 **Currently**
-- Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-ICPC-Community), leading 1000+ members.
+- Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-FCSIT-ICPC-Community), leading 1000+ members.
 - Problem Setter & Contest Coordinator at [Eolymp](https://eolymp.com).
 - Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/).
 - Open to full stack roles.
