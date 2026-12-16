@@ -1,43 +1,41 @@
 Hi, I'm **Mohamed**.
-- I have a computer.
-- Fixing problems with architecture and logic.
-- Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/)
-- Competitive Programming Hobbyist
-  - Master on Codeforces → [My Account](https://codeforces.com/profile/MIDORIYA_)
-  - ECPC'26 Finalist
-  - Vice Leader and Head of Technical Committee at [HNU ICPC Community](https://github.com/HNU-ICPC-Community), training 1,000+ students.
-  - Problem Setter at [Eolymp platform](https://eolymp.com)
-  - Open Source Contributor at [CPH Extension](https://github.com/agrawal-d/cph)
-    - Merged contribution → [PR #651](https://github.com/agrawal-d/cph/pull/651)
-- [See my CV](https://drive.google.com/file/d/10dMfFbR22_62UgNhLsJ61P03ZfdblkY_/view?usp=sharing)
-- [See My Portfolio](https://mohamediibrahim.dev)
 
-**Projects**
-- [Upsolve.it](https://upsolve-it.hnuicpc.tech) → platform for competitive programmers with auto-generated training sessions, progress tracking, and Codeforces integration. *(Next.js, NestJS, MongoDB, Prisma)*.
-- [Informatics Template Lib (ITL)](https://itl-hub.vercel.app) → competitive programming template hub with a terminal-inspired interface, enabling fast template discovery, organization, and sharing for efficient problem solving. *(Next.js, PostgreSQL, Tailwind CSS, Radix UI)*.
-- [MetaCoder](https://meta-coder.dev) → programming competition platform for contest management, team registration, and event handling. *(Next.js, ExpressJS, MongoDB)*.
-- [Polloi Platform](https://polloi.app) → multi-product ecosystem with a full LMS, enterprise website, and marketing platform with real-time features and multilingual support. *(Next.js, NestJS, PostgreSQL, Redis, RabbitMQ)*.
-- [Linkiasoft CRM](https://crm.linkiasoft.com) → CRM system for sales lead tracking and business workflow management. *(Next.js, NestJS, PostgreSQL, Redis)*.
-- [Study Vault](https://study-vault-material.vercel.app) → material-sharing platform with JWT auth and full-stack Next.js architecture. *(Next.js, MongoDB, TypeScript, Tailwind CSS)*.
-
-**Building**
-- Competitive programming tools.
-- Backend systems and APIs.
-- Scalable web platforms.
-- Developer tools that improve workflow and productivity.
-- Systems that handle real users and real traffic.
-- Software that connects services and automates work.
-
-**Tech stack**
-- **Backend:** `NestJS`, `ExpressJS`, `ASP.NET Core`, `Django`, `Flask`.
-- **Frontend:** `ReactJS`, `Next.js`, `TailwindCSS`.
-- **Database:** `PostgreSQL`, `MongoDB`, `MySQL`, `SQL Server`.
-- **Languages:** `C++`, `C#`, `Go`, `Python`, `TypeScript`.
-- **Tools:** `Prisma`, `Redis`, `RabbitMQ`, `Docker`.
+Full Stack Software Engineer and Codeforces Master. I build and ship production web platforms with Next.js, NestJS and PostgreSQL.
 
 **Currently**
-- Full Stack Engineer at [Linkiasoft](https://github.com/Mohamediibra7im), building scalable web and mobile applications.
+- Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-ICPC-Community), leading 1000+ members.
 - Problem Setter & Contest Coordinator at [Eolymp](https://eolymp.com).
-- Open for internships and software engineering opportunities.
+- Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/).
+- Open to full stack roles.
 
-**Reach me** through [`Email`](mailto:mohamed.iibrahim.omar@gmail.com) or [`Linkedin`](https://linkedin.com/in/mohammed-ibra7im)
+**Experience**
+- Full Stack Project Lead at Tamkin for Digital Solution, led a team of 10. *(Aug – Nov 2026)*
+- Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com), web and mobile apps. *(Sep 2025 – Jul 2026)*
+
+**Competitive Programming**
+- Master on Codeforces → [My Account](https://codeforces.com/profile/MIDORIYA_)
+- ECPC'26 Finalist
+- Open source contributor to [CPH Extension](https://github.com/agrawal-d/cph) → [PR #651](https://github.com/agrawal-d/cph/pull/651)
+
+**Projects**
+- [HNU - FCSIT ICPC Community](https://hnuicpc.tech) → community website with a training roadmap, events calendar, ECPC Hall of Fame and member registration. *(Next.js, PostgreSQL, Drizzle ORM)*
+- [Upsolve.it](https://upsolve-it.hnuicpc.tech) → Codeforces training companion with practice modes, a problem ladder and progress tracking. *(Next.js, NestJS, MongoDB)*
+- [Informatics Template Library](https://templates.hnuicpc.tech) → searchable C++, Python and Java templates with a combined contest calendar. *(Next.js, PostgreSQL, Drizzle ORM)*
+- [Discussion Queue](https://discussions.fcsitsu.site) → live queue for project discussion days, built with Mahmoud Matter. *(Next.js, Socket.IO)*
+- Scori.io 🚧 **In progress** → AI tutoring platform with RAG, math verification and OCR. *(Next.js, NestJS, PostgreSQL)*
+- [Linkiasoft CRM](https://crm.linkiasoft.com) → sales lead tracking and workflow automation. *(Next.js, NestJS, PostgreSQL)*
+- [Polloi Platform](https://polyeducate.com/en) → marketing site, enterprise website and LMS with real-time features. *(Next.js, NestJS, PostgreSQL)*
+- [MetaCoder](https://meta-coder.dev) → programming contest platform with team registration. *(Next.js, Express.js, MongoDB)*
+- [Study Vault](https://study-vault-material.vercel.app) → university course material sharing with an admin area. *(Next.js, MongoDB)*
+
+**Tech stack**
+- **Languages:** `C++`, `C#`, `Go`, `Python`, `TypeScript`, `JavaScript`, `Java`, `SQL`.
+- **Backend:** `NestJS`, `Node.js`, `ExpressJS`, `ASP.NET Core`, `Django`, `Flask`, `REST APIs`.
+- **Frontend:** `React`, `Next.js`, `React Native`, `Angular`, `TailwindCSS`, `Radix UI`, `Framer Motion`, `React Hook Form`, `TanStack Query`, `Zustand`, `GSAP`, `Recharts`, `Monaco Editor`.
+- **Database & ORM:** `PostgreSQL`, `pgvector`, `MongoDB`, `MySQL`, `SQL Server`, `SQLite`, `Redis`, `Prisma`, `Drizzle ORM`, `Mongoose`, `Entity Framework`.
+- **Auth & Validation:** `JWT`, `Better Auth`, `Clerk`, `Zod`.
+- **AI:** `RAG`, `LLMs`, `OCR (Mathpix)`, `SymPy`.
+- **Testing:** `Playwright`, `Bun Test`.
+- **Tools & Services:** `Bun`, `Nodemailer`, `Docker`, `RabbitMQ`, `Git`, `Linux`, `Vercel`, `Cloudinary`, `UploadThing`, `Postman`, `Swagger`.
+
+**Links:** [Portfolio](https://mohamediibrahim.dev) · [CV](https://drive.google.com/file/d/10dMfFbR22_62UgNhLsJ61P03ZfdblkY_/view?usp=sharing) · [Email](mailto:mohamed.iibrahim.omar@gmail.com) · [LinkedIn](https://linkedin.com/in/mohammed-ibra7im)
