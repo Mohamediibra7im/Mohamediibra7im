@@ -3,14 +3,15 @@ Hi, I'm **Mohamed**.
 Full Stack Software Engineer and Codeforces Master. I build and ship production web platforms with Next.js, NestJS and PostgreSQL.
 
 **Currently**
+- Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com).
 - Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-FCSIT-ICPC-Community), leading 1000+ members.
 - Problem Setter & Contest Coordinator at [Eolymp](https://eolymp.com).
 - Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/).
 - Open to full stack roles.
 
 **Experience**
+- Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com), web and mobile apps. *(Sep 2025 – Present)*
 - Full Stack Project Lead at Tamkin for Digital Solution, led a team of 10. *(Aug – Nov 2026)*
-- Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com), web and mobile apps. *(Sep 2025 – Jul 2026)*
 
 **Competitive Programming**
 - Master on Codeforces → [My Account](https://codeforces.com/profile/MIDORIYA_)
@@ -22,7 +23,7 @@ Full Stack Software Engineer and Codeforces Master. I build and ship production 
 - [Upsolve.it](https://upsolve-it.hnuicpc.tech) → Codeforces training companion with practice modes, a problem ladder and progress tracking. *(Next.js, NestJS, MongoDB)*
 - [Informatics Template Library](https://templates.hnuicpc.tech) → searchable C++, Python and Java templates with a combined contest calendar. *(Next.js, PostgreSQL, Drizzle ORM)*
 - [Discussion Queue](https://discussions.fcsitsu.site) → live queue for project discussion days, built with Mahmoud Matter. *(Next.js, Socket.IO)*
-- Scori.io 🚧 **In progress** → AI tutoring platform with RAG, math verification and OCR. *(Next.js, NestJS, PostgreSQL)*
+- Scori.io <kbd>In progress</kbd> → AI tutoring platform with RAG, math verification and OCR. *(Next.js, NestJS, PostgreSQL)*
 - [Linkiasoft CRM](https://crm.linkiasoft.com) → sales lead tracking and workflow automation. *(Next.js, NestJS, PostgreSQL)*
 - [Polloi Platform](https://polyeducate.com/en) → marketing site, enterprise website and LMS with real-time features. *(Next.js, NestJS, PostgreSQL)*
 - [MetaCoder](https://meta-coder.dev) → programming contest platform with team registration. *(Next.js, Express.js, MongoDB)*
