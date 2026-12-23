@@ -23,6 +23,7 @@ Full Stack Software Engineer and Codeforces Master. I build and ship production 
 - [Upsolve.it](https://upsolve-it.hnuicpc.tech) → Codeforces training companion with practice modes, a problem ladder and progress tracking. *(Next.js, NestJS, MongoDB)*
 - [Informatics Template Library](https://templates.hnuicpc.tech) → searchable C++, Python and Java templates with a combined contest calendar. *(Next.js, PostgreSQL, Drizzle ORM)*
 - [Discussion Queue](https://discussions.fcsitsu.site) → live queue for project discussion days, built with Mahmoud Matter. *(Next.js, Socket.IO)*
+- [My Pocket](https://my-pocket-eg.vercel.app) → Android budgeting app that splits income into accounts and records spending from bank and wallet SMS, fully on-device in Arabic and English. *(React Native, Expo, SQLite)*
 - Scori.io <kbd>In progress</kbd> → AI tutoring platform with RAG, math verification and OCR. *(Next.js, NestJS, PostgreSQL)*
 - [Linkiasoft CRM](https://crm.linkiasoft.com) → sales lead tracking and workflow automation. *(Next.js, NestJS, PostgreSQL)*
 - [Polloi Platform](https://polyeducate.com/en) → marketing site, enterprise website and LMS with real-time features. *(Next.js, NestJS, PostgreSQL)*
