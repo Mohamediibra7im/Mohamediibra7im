@@ -7,7 +7,6 @@ Full Stack Software Engineer and Codeforces Master. I build and ship production 
 - Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-FCSIT-ICPC-Community), leading 1000+ members.
 - Problem Setter & Contest Coordinator at [Eolymp](https://eolymp.com).
 - Senior year computer science student at [Helwan National University](http://www.hnu.edu.eg/).
-- Open to full stack roles.
 
 **Experience**
 - Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com), web and mobile apps. *(Sep 2025 – Present)*
