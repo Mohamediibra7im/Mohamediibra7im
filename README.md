@@ -2,6 +2,8 @@ Hi, I'm **Mohamed**.
 
 Full Stack Software Engineer and Codeforces Master. I build and ship production web platforms with Next.js, NestJS and PostgreSQL.
 
+[![committers.top badge](https://user-badge.committers.top/egypt/Mohamediibra7im.svg)](https://user-badge.committers.top/egypt/Mohamediibra7im)
+
 **Currently**
 - Full Stack Software Engineer at [Linkiasoft](https://linkiasoft.com).
 - Community President at [HNU - FCSIT ICPC Community](https://github.com/HNU-FCSIT-ICPC-Community), leading 1000+ members.
